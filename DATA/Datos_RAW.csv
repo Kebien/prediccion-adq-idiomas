@@ -1,0 +1,113 @@
+Marca temporal,"P1.
+¿En qué país naciste?  ","P2.
+¿En qué zona reside? (Norte, Sur, Este u Oeste)","P3.
+¿Cuál es tu edad en años? (Ejemplo de respuesta: 21)","P4.
+¿Facultad a la que perteneces?","P5.
+Carrera cursada o cursando","P6.
+¿Semestre el cual estás cursando?","P7.
+¿Cuál es tu nivel educativo más alto?  ","P8.
+¿En qué área se encuentra principalmente tu estudio o trabajo?  ","P9.
+¿Cuál fue el idioma principal que se hablaba en tu hogar durante tu infancia?  ","P10-A.
+¿Hablas algún segundo idioma?","P10-B.
+¿Qué idioma? (Referente a la pregunta anterior)","P11.
+¿Tienes amigos o familiares que residen en el extranjero?","P12-A.
+¿Tomaste cursos para estudiar un idioma?","P12-B
+¿Pagaste por los cursos?","P12-C
+¿En caso de pagar, cuanto ha sido el monto pagado?","P13.
+Aproximadamente ¿Cuántos cursos formales de idiomas (escuela, academia, universidad) has tomado a lo largo de tu vida?  ","P14.
+¿Cuántos años aproximadamente has dedicado a estudiar algún idioma adicional al de tu infancia?  ","P15.
+¿Cuántas horas a la semana consumes contenidos en otros idiomas (series, películas, videos, música, redes sociales, podcasts, etc.)?  ","P16-A.
+¿Utilizas aplicaciones o plataformas en línea para aprender o practicar idiomas?","P16-B
+¿Qué aplicaciones usas?","P16-C
+En promedio ¿Cuántos días a la semana usas estas aplicaciones o plataformas?  (Respecto a la pregunta anterior)","P17.
+En una escala de 0 a 10
+¿Qué tan motivado(a) te sientes para aprender o mejorar un idioma distinto al que aprendiste en tu infancia?
+
+0 = Nada motivado(a)  10 = Extremadamente motivado(a)  ","P18-A.
+¿Cuál es tu segundo idioma más fuerte?    ","P18-B.
+En una escala de 0 a 10, ¿Cómo evaluarías tu nivel actual en ese segundo idioma? 
+
+0 = No lo hablo en absoluto  10 = Lo hablo como un nativo o casi nativo  ","P19.
+¿Te gustaría hacer una Maestría o Posgrado en el Extranjero?","P20.
+¿En dónde te gustaría hacer dicha Maestría o Posgrado?"
+2025/11/25 9:07:32 a. m. GMT-6,México ,Sur ,23,Ingeniería ,Ingeniería civil ,Quinto semestre ,Bachillerato / Preparatoria,Ciencias e Ingeniería,Español,No,,No,Si,Si,"$5,000",3,3,8,No,,2,6,Inglés ,1,Si,Alemania 
+2025/11/25 9:43:07 a. m. GMT-6,México ,Oeste ,23,Ingeniería ,Ingeniería petrolera ,4,Licenciatura / Grado universitario,Ciencias e Ingeniería,Español ,No,,Si,0,no,Cero,3 a 5 cursos,6,3,Si,Duolingo ,1,7,Inglés ,3,Si,Inglaterra 
+2025/11/26 10:19:17 a. m. GMT-6,MEXICO,OESTE,22,Ingenieria,Sistemas biomedicos,8,Licenciatura / Grado universitario,Ciencias e Ingeniería,Español,Si,Ingles,Si,Si,Si,$1,7,4,3,Si,Duolingo,7,8,Español,6,Si,Alemania
+2025/11/26 10:28:04 a. m. GMT-6,Suiza,Este,20,Economía,Economía,1,Bachillerato / Preparatoria,"Negocios, economía y administración",Ruso,Si,"Alemán, inglés, español",Si,Sí,Sí,34720 MXN,2,10,10,No,,,6,Alemán,10,Si,Suiza
+2025/11/26 3:42:24 p. m. GMT-6,México,Sur,18,Facultad de Ingeniería,Ingeniería en Computación,1er semestre,Bachillerato / Preparatoria,Ciencias e Ingeniería,Español,No,,No,Si,si,7000,3,2,4,No,,0,7,Inglés,,No,
+2025/11/26 3:49:12 p. m. GMT-6,México ,Sur,25,Ingeniería ,Ingeniería Mecatronica ,Egresada ,Licenciatura / Grado universitario,Ciencias e Ingeniería,Español ,Si,Inglés ,No,Si,Si,$3000 mensual ,3,10,10,No,Ninguna ,0,10,Inglés ,7,Si,Alemania 
+2025/11/26 3:50:50 p. m. GMT-6,Mexico,Centro,24,Ingenieria,Electrica electronica,10,Licenciatura / Grado universitario,Ciencias e Ingeniería,Español,Si,Inglés,Si,Si,No,,11,10,8,Si,Duolingo,1,10,Inglés,9,Si,Europa. Canada
+2025/11/26 3:55:10 p. m. GMT-6,México ,Norte,21,Facultad de ingeniería ,Ingeniería mecatrónica,7,Licenciatura / Grado universitario,Ciencias e Ingeniería,Español,Si,Inglés y japonés ,No,Sí,Sí,2,2,10,10,No,,,8,Inglés,8,Si,Estados Unidos o Japón
+2025/11/26 4:21:57 p. m. GMT-6,Mexico,Sur,25,Ciencias,Matematicas,8,Bachillerato / Preparatoria,Ciencias e Ingeniería,español,No,,Si,Sí,No,,10,7,3,No,,,3,Ingles,3,No,
+2025/11/26 4:50:11 p. m. GMT-6,México ,Este ,25,Facultad de Ingeniería ,Ing. Geofísica,9no,Bachillerato / Preparatoria,Ciencias e Ingeniería,Español,Si,Inglés ,Si,Si,No,N/A,3,10,6,No,N/A,0,8,Inglés ,5,Si,Inglaterra o Alemania 
+2025/11/26 4:58:47 p. m. GMT-6,México ,Centro,26,FMVZ UNAM ,Medicina veterinaria y zootecnia ,10mo,Bachillerato / Preparatoria,Ciencias de la salud,Español ,No,Inglés a medias,No,Sí ,Sí ,$3'000 pesos,Inglés desde la primaria a la preparatoria,1,1,No,/,0,2,Inglés ,4,No,No me interesa 
+2025/11/26 7:33:34 p. m. GMT-6,México ,"En Ciudad de México, el centro-sur del país ?)",22,ENALLT,Licenciatura en Traducción ,Noveno,Licenciatura / Grado universitario,Humanidades y artes,Español,Si,Inglés ,Si,Si,Si,2 pesos,Uno,4,8,No,,,8,Inglés ,8,Si,En China o algún país angloparlante
+2025/11/26 7:37:43 p. m. GMT-6,México,Norte,27,Facultad de psicología ,Psicología,Egresada,Licenciatura / Grado universitario,Ciencias de la salud,Español,Si,Inglés ,Si,Si,Si,$500- $1200,2,3,10,No,,,10,Inglés ,9,Si,USA O España
+2025/11/26 7:45:41 p. m. GMT-6,Mexico,Sur ,23,FCPYS ,RR.II ,6to ,Licenciatura / Grado universitario,Ciencias sociales,Español Americano ,No,,Si,Si,Si,"Son por parte de la escuela, pago 2 pesos por ser parte de la universidad ",1,2,7,Si,"Duolingo, Readable, IAs ",3,10,Inglés ,6,Si,Canadá 
+2025/11/26 9:15:46 p. m. GMT-6,Mexico,Sur,25,Facultad de Ingeniería,Ingeniería en sistemas biomédicos,9,Licenciatura / Grado universitario,Ciencias de la salud,Español,Si,Inglés,Si,no,no,,2,10,10,No,,,7,Inglés,9,Si,Suecia
+2025/11/26 9:52:41 p. m. GMT-6,México ,Sur,20,Facultad de ingeniería ,Ingeniería Petrolera ,5,Técnico / Tecnológico,Ciencias e Ingeniería,Español ,Si,Inglés ,No,Sí ,Sí ,"20,000",1,5,7,Si,Cursos del idioma en YouTube ,0,10,Inglés ,8,No,N/A
+2025/11/26 10:29:02 p. m. GMT-6,México ,Este ,26,Ingeniería ,Geofísica ,Séptimo ,Bachillerato / Preparatoria,Ciencias e Ingeniería,Español ,No,,No,No,,,2,2,3,No,,,7,Inglés ,3,No,
+2025/11/27 3:49:43 p. m. GMT-6,México ,Sur,24,Polakitas ,Relaciones Internacionales ,Egresada,Licenciatura / Grado universitario,Ciencias sociales,Español,Si,Inglés ,Si,Si,No,,Desde las clases de secundaria pública hasta Universidad ,10,3,Si,Duolingo ,3,10,Inglés ,8,Si,Algún país europeo 
+2025/11/28 6:38:07 a. m. GMT-6,México ,Este ,19,FMVZ,MVZ,3er semestre ,Bachillerato / Preparatoria,Ciencias de la salud,Español ,Si,Dominado ningún hablo un poco de inglés y un poco el francés ,No,Nop ,Nop ,0,Ninguno ,1,4,Si,Duolingo ,5,6,Ingles ,4,Si,"Australia, canada , Holanda, noruega "
+2025/12/02 3:42:36 a. m. GMT-6,Suiza,-,23,Facultad de Traducción e Interpretación,Licenciatura en Comunicación Multilingue,3,Bachillerato / Preparatoria,Humanidades y artes,"Italiano, portugués y francés",Si,"inglés, español",Si,Sí,Sí,Demasiado (+ 100'000 pesos para 4 meses en Canada),02-mar,8,8,No,,,10,Español,9,Si,México o Canada 
+2025/12/02 4:45:47 a. m. GMT-6,Suiza,Oeste,21,FTI,Cursada,1,Bachillerato / Preparatoria,Lenguas,Francés,No,,Si,Si,Si,"No se, pero 500chf el año","Muchos, en la escuela, universidad, summer camp y en la maison des langues (universidad)",10,6,Si,"Duolingo, podcast en otros idiomas (Spotify 
+)",4,7,Alemán,7,Si,No se
+2025/12/02 6:12:09 a. m. GMT-6,suiza,oeste,23,letras ,literatura francesa y española ,quinto ,Licenciatura / Grado universitario,Humanidades y artes,francés,Si,español e inglés,Si,si,si ,213'000 pesos,más de 3 meses en Inglaterra en una escuela de idiomas y 2 meses en España en adición a los cursos escolares ,5,5,No,,,10,español,9,Si,Holanda
+2025/12/02 8:34:44 a. m. GMT-6,suiza ,norte ,20,Enallt,Traducción ,3,Bachillerato / Preparatoria,Humanidades y artes,Francés,Si,"alemán, español e inglés ",No,sí,no,,fueron 10 años de clases en la escuela en total ,6,10,Si,duolingo ,7,10,español ,10,Si,México 
+2025/12/06 2:40:27 p. m. GMT-6,México,"Este (Centro, creo que falto esa opción porque soy de ahí)",21,Facultad de ingeniería,Ingeniería en computación,5°,Técnico / Tecnológico,Ciencias e Ingeniería,Español,Si,inglés y Chino,No,Sí,Sí,$2,8,2,2,Si,Duolingo， 學中文,1,8,inglés,5,Si,China
+2025/12/06 2:54:51 p. m. GMT-6,México ,Centro ,18,Facultad de Ciencias Políticas y Sociales ,Relaciones Internacionales ,Primero ,Bachillerato / Preparatoria,Ciencias sociales,Español,No,,Si,"Si, Inglés y francés ","Si, de ingles",500,5,3,7,Si,Duolingo ,7,10,Ingles,3,Si,Canadá 
+2025/12/06 4:38:51 p. m. GMT-6,México,Sur,22,Facultad de enfermería y obstetricia,Enfermería y obstetricia,3,Bachillerato / Preparatoria,Ciencias de la salud,Español,No,,No,Sí,Sí,$2.00,2,2,1,No,,2,8,Inglés,4,Si,Rusia o España
+2025/12/06 4:40:23 p. m. GMT-6,Mexico,sur,20,Ciencias políticas y sociales ,ciencias políticas ,3,Bachillerato / Preparatoria,Ciencias sociales,español,Si,Ingles,Si,si,no,,2,4,6,Si,depende del idioma ,2,10,ingles,8,Si,china
+2025/12/06 5:43:22 p. m. GMT-6,México,Este,24,Facultad de Ingeniería,Ingeniería en Computación,9,Bachillerato / Preparatoria,Ciencias e Ingeniería,Español,Si,Inglés,Si,No,No,0,12,1,4,No,Ninguna,0,8,Inglés,8,Si,USA
+2025/12/06 5:45:31 p. m. GMT-6,México,Norte,21,Facultad de Psicología,Psicología,5,Bachillerato / Preparatoria,Ciencias sociales,Español,Si,Inglés,No,Si,Si,2000,6,6,2,Si,Duolingo,1,7,Inglés,7,Si,China
+2025/12/06 5:50:15 p. m. GMT-6,México,Oeste,19,Facultad de Ingeniería,Ingeniería Industrial,3,Bachillerato / Preparatoria,Ciencias e Ingeniería,Español,Si,Inglés,Si,Si,Si,2,6,2,2,Si,Master English,3,8,Inglés,6,Si,Francia
+2025/12/06 6:45:27 p. m. GMT-6,México,Centro Sur,20,Facultad de Ciencias,Ciencias de la Computación ,5to ,Bachillerato / Preparatoria,Ciencias e Ingeniería,Español,Si,Inglés,Si,Sí,Sí,No podría dar una cifra porque fueron años de formación escolar,Desde preescolar hasta bachillerato,10,10,Si,Duolingo,7,8,Inglés,9,Si,Oxford o Cambridge
+2025/12/07 9:49:37 a. m. GMT-6,mexico ,centro,21,facultad de ingeniería ,ingeniería mecatrónica,7,Licenciatura / Grado universitario,Ciencias e Ingeniería,español,Si,inglés y japonés ,No,de japonés sí,sí,2,1,10,10,No,,0,8,inglés ,7,Si,japón o estados unidos 
+2025/12/07 1:14:12 p. m. GMT-6,México,Sur,23,Ingeniería,Ingeniería en sistemas biomédicos,9° semestre,Licenciatura / Grado universitario,Ciencias e Ingeniería,Español,Si,Inglés,No,si,si,1300-2300 pesos mexicanos,2,4,10,Si,"Pingo AI, Instagram",4,10,inglés,9,Si,China
+2025/12/07 1:18:47 p. m. GMT-6,México,Norte,22,Ciencias Políticas,Relaciones Internacionales,4°,Bachillerato / Preparatoria,Ciencias sociales,Español,Si,Inglés,No,Sí,Sí,"$1,500",2,2,3,Si,"Duolingo, YouTube",4,8,Inglés,6,Si,Canadá
+2025/12/07 1:22:19 p. m. GMT-6,Suiza,Este,21,Ingeniería,Ingeniería mecatrónica,2°,Licenciatura / Grado universitario,Ciencias e Ingeniería,Ruso,Si,Alemán,Si,Sí,No,Ninguno,1,3,5,Si,"Pingo AI, YouTube",3,8,Ruso,8,Si,España
+2025/12/07 1:26:01 p. m. GMT-6,México,Sur,22,Ingeniería,Ingeniería Industrial,6°,Licenciatura / Grado universitario,Ciencias e Ingeniería,Español,Si,Portugués,Si,No,No,Ninguno,0,1,3,No,Ninguna,0,7,Portugués,4,No,No aplica
+2025/12/07 1:28:42 p. m. GMT-6,México,Oeste,27,Derecho,Derecho civil ,10°,Licenciatura / Grado universitario,Ciencias sociales,Español,Si,Chino-Mandarín,Si,Sí,Sí,"$3,500",3,5,5,Si,"Pleco, WordReference, YouTube",5,10,Inglés,,Si,Taiwán
+2025/12/07 2:11:08 p. m. GMT-6,México,Este,25,Filosofía y letras,Pedagogía,5°,Licenciatura / Grado universitario,Humanidades y artes,Español,No,Ninguno,No,Ninguno,No aplica,0,0,0,4,No,No aplica,0,2,No aplica,0,No,No aplica
+2025/12/07 2:13:26 p. m. GMT-6,México ,Sur,22,Psicología ,Psicología ,7,Licenciatura / Grado universitario,Ciencias de la salud,Español ,Si,Inglés ,No,Si,Si,30000,Uno,0,6,No,Ninguna,0,9,Inglés ,6,Si,Europa
+2025/12/07 2:14:17 p. m. GMT-6,México,Norte,20,Medicina,Medicina General,8°,Licenciatura / Grado universitario,Ciencias de la salud,Español,Si,Inglés y francés,Si,Si,Si,$400,3,4,7,Si,"Instagram, Duolingo, Pingo AI",5,9,Inglés,6,Si,Inglaterra
+2025/12/07 2:18:19 p. m. GMT-6,México,Sur,21,Contaduría,Administración de Empresas,8°,Licenciatura / Grado universitario,"Negocios, economía y administración",Español,Si,Inglés,Si,Si,Si,"$3,000",2,3,10,Si,YouTube,3,9,Inglés,6,Si,California
+2025/12/07 2:19:42 p. m. GMT-6,México ,Sur,20,Psicología ,Psicología ,5,Licenciatura / Grado universitario,Ciencias de la salud,Español,No,,No,No,No,No,Ninguno,0,8,No,Ninguna,0,0,No,0,No,No
+2025/12/07 2:21:24 p. m. GMT-6,México,Norte,21,Ingeniería,Ingeniería en computación,4°,Licenciatura / Grado universitario,Ciencias e Ingeniería,Español,Si,Italiano,No,Sí,Sí,"$2,400",2,4,5,No,No aplica,5,9,Italiano,6,Si,Roma
+2025/12/07 3:57:30 p. m. GMT-6,México ,Oeste ,25,Ingeniería ,Ingeniería Petrolera ,10°,Licenciatura / Grado universitario,Ciencias e Ingeniería,Español ,Si,Portugués ,Si,So,Si,"$1,200",1,2,4,Si,"Duolingo, Pingo Ai",3,7,Portugués ,5,Si,Lisboa 
+2025/12/07 3:59:34 p. m. GMT-6,México ,Sur ,23,Ingeniería ,Ingeniería mecánica ,9°,Licenciatura / Grado universitario,Ciencias e Ingeniería,Español e inglés ,Si,Inglés ,Si,No,No,0,Ninguno ,10,10,No,Ninguna ,0,9,Inglés ,9,Si,California 
+2025/12/07 4:01:27 p. m. GMT-6,México ,Este ,22,Contaduría ,Negocios internacionales ,7°,Licenciatura / Grado universitario,"Negocios, economía y administración",Español ,Si,Alemán,Si,Si ,Si,"$8,000",4,6,8,No,Ninguna ,0,9,Inglés ,8,Si,Berlín 
+2025/12/07 4:28:59 p. m. GMT-6,México,Norte,21,Medicina,Medicina,5,Bachillerato / Preparatoria,Ciencias de la salud,Español,Si,Inglés,No,No,No,0,10,5,2,No,N/A,0,8,Inglés,7,Si,China
+2025/12/07 4:31:06 p. m. GMT-6,México,Sur,19,Ingeniería,Industrial,3,Bachillerato / Preparatoria,Ciencias e Ingeniería,Español,Si,Inglés,No,Si,Si,2000,5,2,5,Si,Duolingo,1,6,Inglés,6,No,N/A
+2025/12/07 4:33:11 p. m. GMT-6,México,Este,20,Facultad de Filosofía,Filosofía,4,Bachillerato / Preparatoria,Ciencias sociales,Español,Si,Inglés,No,Si,No,0,6,3,5,Si,Master English,2,8,Inglés,7,Si,España
+2025/12/07 4:35:29 p. m. GMT-6,México,Oeste,23,Odontología,Cirujano dentista,7,Bachillerato / Preparatoria,Ciencias de la salud,Español,Si,Inglés,Si,Si,Si,6000,8,4,8,Si,Master English,2,8,Inglés,8,Si,USA
+2025/12/07 5:17:04 p. m. GMT-6,México,Sur,25,Administración ,Administración ,4,Licenciatura / Grado universitario,"Negocios, economía y administración",Español,Si,Inglés ,Si,Si,Si,"$3,000",1,1,1,No,Ninguna,0,9,No tengo,3,Si,España
+2025/12/07 6:48:52 p. m. GMT-6,México,Sur,20,Psicología,Psicología,5,Bachillerato / Preparatoria,Ciencias sociales,Español,Si,Inglés,No,Si,No,Na,10,8,8,Si,Master English,2,7,Inglés,6,No,Na
+2025/12/07 6:51:19 p. m. GMT-6,México,Norte,21,Facultad de Derecho,Derecho,6,Bachillerato / Preparatoria,Ciencias sociales,Español,No,Na,No,Na,Na,Na,Na,0,2,No,Na,0,5,Na,0,Si,USA
+2025/12/07 6:53:35 p. m. GMT-6,México,Norte,19,Facultad de Ciencias,Física,3,Bachillerato / Preparatoria,Ciencias e Ingeniería,Español,Si,Inglés,No,Si,No,Na,5,7,5,Si,Duolingo,1,6,Inglés,6,No,Na
+2025/12/07 6:55:58 p. m. GMT-6,México,Este,23,Facultad de Ciencias,Física Biomédica,8,Bachillerato / Preparatoria,Ciencias e Ingeniería,Español,Si,Inglés,No,Si,No,Na,10,8,5,No,Na,0,8,Inglés,8,Si,Países Bajos
+2025/12/07 7:01:19 p. m. GMT-6,México,Norte,23,Facultad de Medicina,Médico Cirujano ,6°,Licenciatura / Grado universitario,Ciencias de la salud,Español,Si,Frances,Si,Si,Na,Na,1,3,5,Si,YouTube,5,9,Frances,6,Si,Bordeaux
+2025/12/07 7:19:40 p. m. GMT-6,México,Sur,24,Facultad de Contaduría,Negocios Internacionales ,9°,Licenciatura / Grado universitario,"Negocios, economía y administración",español,Si,Frances,No,Si,Si,"$30,000",2,2,4,Si,"Duolingo, Pingo AI, Instagram, Conjugaison ",5,9,Inglés,4,Si,Paris
+2025/12/07 7:22:21 p. m. GMT-6,México,Este,22,Facultad de Contaduría,Contaduría,5°,Licenciatura / Grado universitario,"Negocios, economía y administración",Español,Si,Ingles,No,si,si,"$40,000",4,4,8,No,Na,3,4,Ingles,9,Si,California
+2025/12/07 7:25:33 p. m. GMT-6,Mexico,Oeste,24,Facultad de Psicología,Psicología,9°,Licenciatura / Grado universitario,Ciencias de la salud,Español,Si,Ingles,Si,SI,SI,"$24,000",2,6,10,Si,"YouTube, Insagram, Pingo AI",7,10,Ingles,8,Si,California
+2025/12/07 7:27:54 p. m. GMT-6,Mexico,Norte,21,Facultad de Derecho,Derecho Pena,3°,Licenciatura / Grado universitario,Ciencias sociales,Español,Si,Aleman,Si,Si,Na,Na,2,6,6,Si,YouTube,5,8,Aleman,6,Si,Alemania
+2025/12/07 7:30:01 p. m. GMT-6,Mexico,Norte,22,Facultad de Derecho,Derecho Penal,4°,Licenciatura / Grado universitario,Ciencias sociales,Español,Si,Ingles,No,Si,Si,"$50,000",5,8,10,Si,"Pingo AI, Chat GPT, Instagram",5,10,Ingles,9,Si,USA
+2025/12/07 7:32:20 p. m. GMT-6,México,Oeste,21,Facultad de Ingeniería,Ingeniería Petrolera,2°,Licenciatura / Grado universitario,Ciencias e Ingeniería,Español,Si,Aleman,No,Si,Si,"$5,000",1,1,5,Si,Duolingo,7,9,Aleman,4,Si,Alemania
+2025/12/07 7:36:19 p. m. GMT-6,Suiza,Oeste,22,Traducción e Interpretación,Licenciatura en Comunicación Multilingue,6°,Licenciatura / Grado universitario,Ciencias sociales,Portugues ,Si,Aleman,Si,Na,Na,Na,Na,10,10,No,Na,0,10,Aleman,9,Si,Alemania
+2025/12/07 7:38:58 p. m. GMT-6,Mexico,Sur,23,Facultad de Contaduría,Administración de empresas,8°,Licenciatura / Grado universitario,"Negocios, economía y administración",Español,Si,Ingles,No,Si,Si,"$25,000",1,6,10,Si,"YouTube, Instagram",5,9,Ingles,7,Si,USA
+2025/12/07 7:41:21 p. m. GMT-6,USA,Este,22,Facultad de Medicina,Médico cirujano,8°,Licenciatura / Grado universitario,Ciencias de la salud,Ingles,Si,Español,Si,Si,Si,"$10,000",1,5,10,Si,"Pingo AI, Instagram",7,10,Español,8,Si,España
+2025/12/07 7:43:11 p. m. GMT-6,México,Oeste,20,Facultad de Ingeniería,Ingeniería Industrial,3°,Licenciatura / Grado universitario,Ciencias e Ingeniería,Español,No,Na,No,Na,Na,Na,Na,0,1,No,Na,0,4,Na,0,No,Na
+2025/12/07 7:44:59 p. m. GMT-6,México,Norte,22,Facultad de Filosofía y Letras,Pedagogía,6°,Licenciatura / Grado universitario,Humanidades y artes,Español,No,Na,No,Na,Na,Na,Na,0,1,No,Na,0,5,Na,0,Si,Colombia
+2025/12/07 7:46:54 p. m. GMT-6,México,Sur,22,Facultad de Derecho,Derecho Fiscal,6°,Licenciatura / Grado universitario,Ciencias sociales,Español,Si,Ingles,Si,Si,Si,"$50,000",3,10,10,No,Na,0,10,Ingles,9,Si,USA
+2025/12/07 7:51:04 p. m. GMT-6,México,Oeste,25,Facultad de Arquitectura,Urbanismo,10°,Licenciatura / Grado universitario,Ciencias e Ingeniería,Español,Si,Frances,Si,Si,Si,"$33,000",2,6,10,Si,"Duolingo, Netflix",5,9,Frances,7,Si,Paris
+2025/12/07 7:53:02 p. m. GMT-6,México,Oeste,21,Facultad de Arquitectura,Arquitectura,3°,Licenciatura / Grado universitario,Ciencias e Ingeniería,Español,Si,Arabe,No,Si,Si,"$15,000",2,3,4,No,Na,0,10,Ingles,7,No,Na
+2025/12/07 7:56:01 p. m. GMT-6,México,Norte,23,Ciencias Políticas,Periodismo,8°,Licenciatura / Grado universitario,Ciencias sociales,Español,Si,Mandarin,No,Si,Si,"$20,000",1,2,4,Si,"Pleco, WordReference, YouTube",4,10,Mandarin,3,Si,Beijin
+2025/12/07 7:58:30 p. m. GMT-6,México,Este,19,ENEO,Enfermería,3°,Licenciatura / Grado universitario,Ciencias de la salud,Español,Si,Ingles,Si,Si,Si,"$80,000",5,7,10,Si,"Netflix, Instagram",7,10,Ingles,8,Si,USA
+2025/12/07 8:01:59 p. m. GMT-6,México,Oeste,24,Ciencias Políticas,Sociología,10°,Licenciatura / Grado universitario,Ciencias sociales,Español,Si,Ingles,Si,Si,Si,"$40,000",3,4,10,Si,"Instagram, Pingo AI, WordReference",2,4,Ingles,7,Si,USA
+2025/12/07 8:04:49 p. m. GMT-6,México,Oeste,20,Facultad de Ingeniería,Ingeniería mecatrónica,2°,Licenciatura / Grado universitario,Ciencias e Ingeniería,Español,Si,Aleman,No,Si,Si,"$25,000",2,5,6,Si,"Instagram, Netflix, Chat Gpt",5,8,Aleman,5,Si,Alemania
+2025/12/07 8:06:44 p. m. GMT-6,México,Sur,24,Facultad de Medicina,Fisioterapia,9°,Licenciatura / Grado universitario,Ciencias de la salud,Español,Si,Italiano,No,Si,Na,Na,1,2,7,No,"Netflix, Duolingo",6,3,Italiano,4,Si,Italia
+2025/12/07 8:08:35 p. m. GMT-6,México,Norte,22,Facultad de Contaduría,Negocios Internacionales,6°,Licenciatura / Grado universitario,"Negocios, economía y administración",Español,Si,Mandarin,Si,Si,Si,"$10,000",1,2,5,Si,"Pleco, Pingo AI",5,9,Ingles,8,Si,Beijin
+2025/12/07 8:12:14 p. m. GMT-6,México,Oeste,21,Facultad de Ingeniería,Ingeniería Industrial,4°,Licenciatura / Grado universitario,Ciencias e Ingeniería,Español,Si,Frances,Si,Si,Si,"$60,000",1,4,6,Si,Conjugaison y Duolingo,6,10,Frances,6,Si,Suiza
+2025/12/07 8:15:08 p. m. GMT-6,México,Sur,22,Facultad de Medicina,Nutrición,7°,Licenciatura / Grado universitario,Ciencias de la salud,Español,Si,Ingles,No,Si,Si,"$15,000",1,2,4,Si,Duolingo,2,5,Ingles,4,Si,USA
+2025/12/07 10:39:26 p. m. GMT-6,México,Sur,24,Facultad de Derecho,Derecho Penal,10°,Licenciatura / Grado universitario,Ciencias sociales,Español,Si,Frances,Si,Si,Si,"$23,000",2,4,7,Si,"Conjugaison, Netflix, Duolingo",5,8,frances,7,Si,Paris
+2025/12/07 11:39:31 p. m. GMT-6,México,Norte,20,Facultad de Administración y Contaduría,Administración,5,Bachillerato / Preparatoria,Ciencias sociales,Español,No,Na,Si,No,No,Na,0,0,1,No,Na,0,9,Na,0,Si,Paises Bajos

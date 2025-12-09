@@ -1,0 +1,81 @@
+Pais_Origen,Zona_Residencia,Edad,Facultad,Carrera,Semestre,Nivel_Educativo,Area_Estudio,Idioma_Infancia,Habla_Segundo_Idioma,Nombre_Segundo_Idioma,Familia_Extranjero,Tomo_Cursos,Pago_Cursos,Monto_Pagado,Cant_Cursos,Anios_Estudio,Horas_Consumo,Usa_Apps,Nombre_Apps,Dias_Apps,Motivacion,Idioma_Fuerte,Autoeval_Nivel,Interes_Posgrado,Pais_Destino
+mexico ,sur,23,ingenieria,civil,5,bachillerato / preparatoria,ciencias e ingenieria,espanol,no,ninguno,no,si,si,5000,3,3,8,no,ninguno,2.0,6,ingles,1.0,si,europa_occ
+mexico ,oeste,23,ingenieria,petrolera_geofisica,4,licenciatura / grado universitario,ciencias e ingenieria,espanol,no,ninguno,si,si,no,0,4,6,3,si,aplicaciones,1.0,7,ingles,3.0,si,reino_unido
+mexico,oeste,22,ingenieria,computacion_sistemas,8,licenciatura / grado universitario,ciencias e ingenieria,espanol,si,ingles,si,si,si,1,7,4,3,si,aplicaciones,7.0,8,espanol,6.0,si,europa_occ
+suiza,este,20,economia,economia,1,bachillerato / preparatoria,"negocios, economia y administracion",ruso,si,"espanol, ingles, aleman",si,si,si,34720,2,10,10,no,ninguno,0.0,6,aleman,10.0,si,europa_occ
+mexico,sur,18,ingenieria,computacion_sistemas,1,bachillerato / preparatoria,ciencias e ingenieria,espanol,no,ninguno,no,si,si,7000,3,2,4,no,ninguno,0.0,7,ingles,6.5,no,ninguno
+mexico ,sur,25,ingenieria,mecatronica,6,licenciatura / grado universitario,ciencias e ingenieria,espanol,si,ingles,no,si,si,3000,3,10,10,no,ninguno,0.0,10,ingles,7.0,si,europa_occ
+mexico,centro,24,ingenieria,electrica_electronica,10,licenciatura / grado universitario,ciencias e ingenieria,espanol,si,ingles,si,si,no,0,11,10,8,si,aplicaciones,1.0,10,ingles,9.0,si,usa_canada
+mexico ,norte,21,ingenieria,mecatronica,7,licenciatura / grado universitario,ciencias e ingenieria,espanol,si,"ingles, japones",no,si,si,2,2,10,10,no,ninguno,0.0,8,ingles,8.0,si,"usa_canada, asia"
+mexico,sur,25,ciencias,matematicas_fisica,8,bachillerato / preparatoria,ciencias e ingenieria,espanol,no,ninguno,si,si,no,0,10,7,3,no,ninguno,0.0,3,ingles,3.0,no,ninguno
+mexico ,este,25,ingenieria,petrolera_geofisica,9,bachillerato / preparatoria,ciencias e ingenieria,espanol,si,ingles,si,si,no,0,3,10,6,no,ninguno,0.0,8,ingles,5.0,si,"europa_occ, reino_unido"
+mexico ,centro,26,ingenieria,medicina,10,bachillerato / preparatoria,ciencias de la salud,espanol,no,ingles,no,si,si,1,0,1,1,no,ninguno,0.0,2,ingles,4.0,no,ninguno
+mexico ,centro,22,idiomas,lenguas_traduccion,9,licenciatura / grado universitario,humanidades y artes,espanol,si,ingles,si,si,si,2,0,4,8,no,ninguno,0.0,8,ingles,8.0,si,asia
+mexico,norte,27,psicologia,psicologia,6,licenciatura / grado universitario,ciencias de la salud,espanol,si,ingles,si,si,si,850,2,3,10,no,ninguno,0.0,10,ingles,9.0,si,"usa_canada, europa_occ"
+mexico,sur,23,politicas,computacion_sistemas,6,licenciatura / grado universitario,ciencias sociales,espanol,no,ninguno,si,si,si,2,1,2,7,si,"aplicaciones, lectura, ia_herramientas",3.0,10,ingles,6.0,si,usa_canada
+mexico,sur,25,ingenieria,computacion_sistemas,9,licenciatura / grado universitario,ciencias de la salud,espanol,si,ingles,si,no,no,0,2,10,10,no,ninguno,0.0,7,ingles,9.0,si,ninguno
+mexico ,sur,20,ingenieria,petrolera_geofisica,5,tecnico / tecnologico,ciencias e ingenieria,espanol,si,ingles,no,si,si,20000,1,5,7,si,"youtube, clases_zoom",0.0,10,ingles,8.0,no,ninguno
+mexico ,este,26,ingenieria,petrolera_geofisica,7,bachillerato / preparatoria,ciencias e ingenieria,espanol,no,ninguno,no,no,si,0,2,2,3,no,ninguno,0.0,7,ingles,3.0,no,ninguno
+mexico ,sur,24,politicas,relaciones_internacionales,6,licenciatura / grado universitario,ciencias sociales,espanol,si,ingles,si,si,no,0,0,10,3,si,aplicaciones,3.0,10,ingles,8.0,si,ninguno
+mexico ,este,19,ingenieria,veterinaria,3,bachillerato / preparatoria,ciencias de la salud,espanol,si,"ingles, frances",no,no,no,0,0,1,4,si,aplicaciones,5.0,6,ingles,4.0,si,"usa_canada, europa_occ, oceania"
+suiza,sur,23,idiomas,otras_ingenierias,3,bachillerato / preparatoria,humanidades y artes,"frances, italiano, portugues",si,"espanol, ingles",si,si,si,34,2,8,8,no,ninguno,0.0,10,espanol,9.0,si,"usa_canada, latam"
+suiza,oeste,21,ingenieria,computacion_sistemas,1,bachillerato / preparatoria,lenguas,frances,no,ninguno,si,si,si,500,0,10,6,si,"aplicaciones, audio",4.0,7,aleman,7.0,si,ninguno
+suiza,oeste,23,filosofia_humanidades,filosofia_letras,5,licenciatura / grado universitario,humanidades y artes,frances,si,"espanol, ingles",si,si,si,106,2,5,5,no,ninguno,0.0,10,espanol,9.0,si,europa_occ
+suiza ,norte,20,idiomas,lenguas_traduccion,3,bachillerato / preparatoria,humanidades y artes,frances,si,"espanol, ingles, aleman",no,si,no,0,10,6,10,si,aplicaciones,7.0,10,espanol,10.0,si,latam
+mexico,centro,21,ingenieria,computacion_sistemas,5,tecnico / tecnologico,ciencias e ingenieria,espanol,si,"ingles, mandarin",no,si,si,2,8,2,2,si,aplicaciones,1.0,8,ingles,5.0,si,asia
+mexico ,centro,18,politicas,relaciones_internacionales,1,bachillerato / preparatoria,ciencias sociales,espanol,no,ninguno,si,si,si,500,5,3,7,si,aplicaciones,7.0,10,ingles,3.0,si,usa_canada
+mexico,sur,22,salud,enfermeria,3,bachillerato / preparatoria,ciencias de la salud,espanol,no,ninguno,no,si,si,1,2,2,1,no,ninguno,2.0,8,ingles,4.0,si,europa_occ
+mexico,sur,20,politicas,ciencias_politicas,3,bachillerato / preparatoria,ciencias sociales,espanol,si,ingles,si,si,no,0,2,4,6,si,ninguno,2.0,10,ingles,8.0,si,asia
+mexico,este,24,ingenieria,computacion_sistemas,9,bachillerato / preparatoria,ciencias e ingenieria,espanol,si,ingles,si,no,no,0,12,1,4,no,ninguno,0.0,8,ingles,8.0,si,usa_canada
+mexico,norte,21,psicologia,psicologia,5,bachillerato / preparatoria,ciencias sociales,espanol,si,ingles,no,si,si,2000,6,6,2,si,aplicaciones,1.0,7,ingles,7.0,si,asia
+mexico,oeste,19,ingenieria,industrial,3,bachillerato / preparatoria,ciencias e ingenieria,espanol,si,ingles,si,si,si,2,6,2,2,si,ia_herramientas,3.0,8,ingles,6.0,si,europa_occ
+mexico,centro,20,ciencias,computacion_sistemas,5,bachillerato / preparatoria,ciencias e ingenieria,espanol,si,ingles,si,si,si,0,0,10,10,si,aplicaciones,7.0,8,ingles,9.0,si,ninguno
+mexico ,centro,21,ingenieria,mecatronica,7,licenciatura / grado universitario,ciencias e ingenieria,espanol,si,"ingles, japones",no,si,si,2,1,10,10,no,ninguno,0.0,8,ingles,7.0,si,"usa_canada, asia"
+mexico,sur,23,ingenieria,computacion_sistemas,9,licenciatura / grado universitario,ciencias e ingenieria,espanol,si,ingles,no,si,si,1800,2,4,10,si,"redes, ia_herramientas",4.0,10,ingles,9.0,si,asia
+mexico,norte,22,politicas,relaciones_internacionales,4,bachillerato / preparatoria,ciencias sociales,espanol,si,ingles,no,si,si,1500,2,2,3,si,"aplicaciones, youtube",4.0,8,ingles,6.0,si,usa_canada
+suiza,este,21,ingenieria,mecatronica,2,licenciatura / grado universitario,ciencias e ingenieria,ruso,si,aleman,si,si,no,0,1,3,5,si,"youtube, ia_herramientas",3.0,8,ruso,8.0,si,europa_occ
+mexico,sur,22,ingenieria,industrial,6,licenciatura / grado universitario,ciencias e ingenieria,espanol,si,portugues,si,no,no,0,0,1,3,no,ninguno,0.0,7,portugues,4.0,no,ninguno
+mexico,oeste,27,derecho,civil,10,licenciatura / grado universitario,ciencias sociales,espanol,si,mandarin,si,si,si,3500,3,5,5,si,youtube,5.0,10,ingles,6.5,si,asia
+mexico,este,25,ingenieria,pedagogia,5,licenciatura / grado universitario,humanidades y artes,espanol,no,ninguno,no,no,no,0,0,0,4,no,ninguno,0.0,2,ninguno,0.0,no,ninguno
+mexico ,sur,22,psicologia,psicologia,7,licenciatura / grado universitario,ciencias de la salud,espanol,si,ingles,no,si,si,30000,0,0,6,no,ninguno,0.0,9,ingles,6.0,si,ninguno
+mexico,norte,20,salud,medicina,8,licenciatura / grado universitario,ciencias de la salud,espanol,si,"ingles, frances",si,si,si,400,3,4,7,si,"aplicaciones, redes, ia_herramientas",5.0,9,ingles,6.0,si,reino_unido
+mexico,sur,21,contaduria_administracion,administracion,8,licenciatura / grado universitario,"negocios, economia y administracion",espanol,si,ingles,si,si,si,3000,2,3,10,si,youtube,3.0,9,ingles,6.0,si,usa_canada
+mexico ,sur,20,psicologia,psicologia,5,licenciatura / grado universitario,ciencias de la salud,espanol,no,ninguno,no,no,no,0,0,0,8,no,ninguno,0.0,0,ninguno,0.0,no,ninguno
+mexico,norte,21,ingenieria,computacion_sistemas,4,licenciatura / grado universitario,ciencias e ingenieria,espanol,si,italiano,no,si,si,2400,2,4,5,no,ninguno,5.0,9,italiano,6.0,si,ninguno
+mexico ,oeste,25,ingenieria,petrolera_geofisica,10,licenciatura / grado universitario,ciencias e ingenieria,espanol,si,portugues,si,si,si,1200,1,2,4,si,"aplicaciones, ia_herramientas",3.0,7,portugues,5.0,si,ninguno
+mexico ,sur,23,ingenieria,mecanica,9,licenciatura / grado universitario,ciencias e ingenieria,"espanol, ingles",si,ingles,si,no,no,0,0,10,10,no,ninguno,0.0,9,ingles,9.0,si,usa_canada
+mexico ,este,22,contaduria_administracion,relaciones_internacionales,7,licenciatura / grado universitario,"negocios, economia y administracion",espanol,si,aleman,si,si,si,8000,4,6,8,no,ninguno,0.0,9,ingles,8.0,si,europa_occ
+mexico,norte,21,salud,medicina,5,bachillerato / preparatoria,ciencias de la salud,espanol,si,ingles,no,no,no,0,10,5,2,no,ninguno,0.0,8,ingles,7.0,si,asia
+mexico,sur,19,ingenieria,industrial,3,bachillerato / preparatoria,ciencias e ingenieria,espanol,si,ingles,no,si,si,2000,5,2,5,si,aplicaciones,1.0,6,ingles,6.0,no,ninguno
+mexico,este,20,ingenieria,filosofia_letras,4,bachillerato / preparatoria,ciencias sociales,espanol,si,ingles,no,si,no,0,6,3,5,si,ia_herramientas,2.0,8,ingles,7.0,si,europa_occ
+mexico,oeste,23,salud,medicina,7,bachillerato / preparatoria,ciencias de la salud,espanol,si,ingles,si,si,si,6000,8,4,8,si,ia_herramientas,2.0,8,ingles,8.0,si,usa_canada
+mexico,sur,25,contaduria_administracion,administracion,4,licenciatura / grado universitario,"negocios, economia y administracion",espanol,si,ingles,si,si,si,3000,1,1,1,no,ninguno,0.0,9,ninguno,3.0,si,europa_occ
+mexico,sur,20,psicologia,psicologia,5,bachillerato / preparatoria,ciencias sociales,espanol,si,ingles,no,si,no,0,10,8,8,si,ia_herramientas,2.0,7,ingles,6.0,no,ninguno
+mexico,norte,21,derecho,derecho,6,bachillerato / preparatoria,ciencias sociales,espanol,no,ninguno,no,si,si,0,0,0,2,no,ninguno,0.0,5,ninguno,0.0,si,usa_canada
+mexico,norte,19,ciencias,matematicas_fisica,3,bachillerato / preparatoria,ciencias e ingenieria,espanol,si,ingles,no,si,no,0,5,7,5,si,aplicaciones,1.0,6,ingles,6.0,no,ninguno
+mexico,este,23,ciencias,biomedica,8,bachillerato / preparatoria,ciencias e ingenieria,espanol,si,ingles,no,si,no,0,10,8,5,no,ninguno,0.0,8,ingles,8.0,si,europa_occ
+mexico,norte,23,salud,medicina,6,licenciatura / grado universitario,ciencias de la salud,espanol,si,frances,si,si,si,0,1,3,5,si,youtube,5.0,9,frances,6.0,si,ninguno
+mexico,sur,24,contaduria_administracion,relaciones_internacionales,9,licenciatura / grado universitario,"negocios, economia y administracion",espanol,si,frances,no,si,si,30000,2,2,4,si,"aplicaciones, redes, ia_herramientas",5.0,9,ingles,4.0,si,europa_occ
+mexico,este,22,contaduria_administracion,contaduria,5,licenciatura / grado universitario,"negocios, economia y administracion",espanol,si,ingles,no,si,si,40000,4,4,8,no,ninguno,3.0,4,ingles,9.0,si,usa_canada
+mexico,oeste,24,psicologia,psicologia,9,licenciatura / grado universitario,ciencias de la salud,espanol,si,ingles,si,si,si,24000,2,6,10,si,"youtube, ia_herramientas",7.0,10,ingles,8.0,si,usa_canada
+mexico,norte,21,derecho,derecho,3,licenciatura / grado universitario,ciencias sociales,espanol,si,aleman,si,si,si,0,2,6,6,si,youtube,5.0,8,aleman,6.0,si,europa_occ
+mexico,norte,22,derecho,derecho,4,licenciatura / grado universitario,ciencias sociales,espanol,si,ingles,no,si,si,50000,5,8,10,si,"redes, ia_herramientas",5.0,10,ingles,9.0,si,usa_canada
+mexico,oeste,21,ingenieria,petrolera_geofisica,2,licenciatura / grado universitario,ciencias e ingenieria,espanol,si,aleman,no,si,si,5000,1,1,5,si,aplicaciones,7.0,9,aleman,4.0,si,europa_occ
+suiza,oeste,22,idiomas,otras_ingenierias,6,licenciatura / grado universitario,ciencias sociales,portugues,si,aleman,si,si,si,0,0,10,10,no,ninguno,0.0,10,aleman,9.0,si,europa_occ
+mexico,sur,23,contaduria_administracion,administracion,8,licenciatura / grado universitario,"negocios, economia y administracion",espanol,si,ingles,no,si,si,25000,1,6,10,si,"youtube, redes",5.0,9,ingles,7.0,si,usa_canada
+usa,este,22,salud,medicina,8,licenciatura / grado universitario,ciencias de la salud,ingles,si,espanol,si,si,si,10000,1,5,10,si,"redes, ia_herramientas",7.0,10,espanol,8.0,si,europa_occ
+mexico,oeste,20,ingenieria,industrial,3,licenciatura / grado universitario,ciencias e ingenieria,espanol,no,ninguno,no,si,si,0,0,0,1,no,ninguno,0.0,4,ninguno,0.0,no,ninguno
+mexico,norte,22,ingenieria,pedagogia,6,licenciatura / grado universitario,humanidades y artes,espanol,no,ninguno,no,si,si,0,0,0,1,no,ninguno,0.0,5,ninguno,0.0,si,latam
+mexico,sur,22,derecho,derecho,6,licenciatura / grado universitario,ciencias sociales,espanol,si,ingles,si,si,si,50000,3,10,10,no,ninguno,0.0,10,ingles,9.0,si,usa_canada
+mexico,oeste,25,arquitectura,arquitectura_diseno,10,licenciatura / grado universitario,ciencias e ingenieria,espanol,si,frances,si,si,si,33000,2,6,10,si,"aplicaciones, streaming, redes",5.0,9,frances,7.0,si,europa_occ
+mexico,oeste,21,arquitectura,arquitectura_diseno,3,licenciatura / grado universitario,ciencias e ingenieria,espanol,si,arabe,no,si,si,15000,2,3,4,no,ninguno,0.0,10,ingles,7.0,no,ninguno
+mexico,norte,23,politicas,comunicacion,8,licenciatura / grado universitario,ciencias sociales,espanol,si,mandarin,no,si,si,20000,1,2,4,si,youtube,4.0,10,mandarin,3.0,si,ninguno
+mexico,este,19,salud,enfermeria,3,licenciatura / grado universitario,ciencias de la salud,espanol,si,ingles,si,si,si,80000,5,7,10,si,"streaming, redes",7.0,10,ingles,8.0,si,usa_canada
+mexico,oeste,24,politicas,sociologia,10,licenciatura / grado universitario,ciencias sociales,espanol,si,ingles,si,si,si,40000,3,4,10,si,"redes, ia_herramientas",2.0,4,ingles,7.0,si,usa_canada
+mexico,oeste,20,ingenieria,mecatronica,2,licenciatura / grado universitario,ciencias e ingenieria,espanol,si,aleman,no,si,si,25000,2,5,6,si,"streaming, redes, ia_herramientas",5.0,8,aleman,5.0,si,europa_occ
+mexico,sur,24,salud,salud,9,licenciatura / grado universitario,ciencias de la salud,espanol,si,italiano,no,si,si,0,1,2,7,no,"aplicaciones, streaming, redes",6.0,3,italiano,4.0,si,europa_occ
+mexico,norte,22,contaduria_administracion,relaciones_internacionales,6,licenciatura / grado universitario,"negocios, economia y administracion",espanol,si,mandarin,si,si,si,10000,1,2,5,si,ia_herramientas,5.0,9,ingles,8.0,si,ninguno
+mexico,oeste,21,ingenieria,industrial,4,licenciatura / grado universitario,ciencias e ingenieria,espanol,si,frances,si,si,si,60000,1,4,6,si,"aplicaciones, ia_herramientas",6.0,10,frances,6.0,si,europa_occ
+mexico,sur,22,salud,salud,7,licenciatura / grado universitario,ciencias de la salud,espanol,si,ingles,no,si,si,15000,1,2,4,si,aplicaciones,2.0,5,ingles,4.0,si,usa_canada
+mexico,sur,24,derecho,derecho,10,licenciatura / grado universitario,ciencias sociales,espanol,si,frances,si,si,si,23000,2,4,7,si,"aplicaciones, streaming, redes, ia_herramientas",5.0,8,frances,7.0,si,europa_occ
+mexico,norte,20,contaduria_administracion,administracion,5,bachillerato / preparatoria,ciencias sociales,espanol,no,ninguno,si,no,no,0,0,0,1,no,ninguno,0.0,9,ninguno,0.0,si,europa_occ

@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+
+DATA/
+
+models/*.pkl
+
+.DS_Store
+.vscode/
