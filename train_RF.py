@@ -3,7 +3,14 @@ from sklearn.ensemble import RandomForestClassifier
 import joblib
 import matplotlib.pyplot as plt
 import seaborn as sns
-from sklearn.metrics import accuracy_score, classification_report, confusion_matrix
+from sklearn.metrics import (
+    accuracy_score, 
+    classification_report, 
+    confusion_matrix, 
+    zero_one_loss,    
+    log_loss,         
+    roc_auc_score    
+)
 import os
 
 from src.funciones import preparar_datos_entrenamiento
@@ -11,10 +18,10 @@ from src.funciones import preparar_datos_entrenamiento
 def entrenar_rf():
     print("--- ENTRENAMIENTO RANDOM FOREST ---")
     
-    if not os.path.exists('DATA/Dataset_Clean.csv'):
-        print("ERROR: Falta DATA/Dataset_Clean.csv")
+    if not os.path.exists('DATA/Dataset_clean.csv'):
+        print("ERROR: Falta DATA/Dataset_clean.csv")
         return
-    df_clean = pd.read_csv('DATA/Dataset_Clean.csv')
+    df_clean = pd.read_csv('DATA/Dataset_clean.csv')
 
     print("Preparando y balanceando datos...")
     X_train, X_test, y_train, y_test = preparar_datos_entrenamiento(df_clean)
@@ -31,10 +38,27 @@ def entrenar_rf():
 
     # 5. Evaluar
     y_pred = model.predict(X_test)
+    y_prob = model.predict_proba(X_test) 
+
+    # --- CÁLCULO DE MÉTRICAS ---
     acc = accuracy_score(y_test, y_pred)
+    error = zero_one_loss(y_test, y_pred) # Tasa de error (1 - Accuracy)
+    
+    # Log Loss (Métrica de incertidumbre)
+    loss = log_loss(y_test, y_prob)
+    
+    # ROC AUC (Métrica de calidad de separación)
+    auc = roc_auc_score(y_test, y_prob, multi_class='ovr', average='weighted')
+
     etiquetas = ['Bajo', 'Medio', 'Alto']
     
-    print(f"\nRESULTADOS RANDOM FOREST (Accuracy: {acc:.2%})")
+    print(f"\n--- RESULTADOS RANDOM FOREST ---")
+    print(f"✅ Exactitud (Accuracy):  {acc:.2%}")
+    print(f"❌ Tasa de Error:         {error:.2%}")
+    print(f"📉 Log Loss:              {loss:.4f}")
+    print(f"📊 ROC-AUC Score:         {auc:.4f} ")
+    
+    print("\n--- Reporte de Clasificación ---")
     print(classification_report(y_test, y_pred, target_names=etiquetas))
 
     # Gráficas

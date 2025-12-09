@@ -2,7 +2,6 @@ import tkinter as tk
 from tkinter import ttk, messagebox
 import pandas as pd
 
-# IMPORTAMOS TU LÓGICA DE PREDICCIÓN
 from predict import predecir_nuevo_alumno
 
 class AplicacionPrediccion:
@@ -11,11 +10,9 @@ class AplicacionPrediccion:
         self.root.title("Sistema de Predicción de Talento - Idiomas")
         self.root.geometry("600x750")
         
-        # Título
         lbl_titulo = tk.Label(root, text="Ingrese Datos del Alumno", font=("Arial", 16, "bold"))
         lbl_titulo.pack(pady=10)
 
-        # Canvas para hacer Scroll si la ventana es chica
         self.main_frame = tk.Frame(root)
         self.main_frame.pack(fill=tk.BOTH, expand=1)
         
@@ -31,8 +28,7 @@ class AplicacionPrediccion:
         self.frame_campos = tk.Frame(self.canvas)
         self.canvas.create_window((0, 0), window=self.frame_campos, anchor="nw")
 
-        # --- DEFINICIÓN DE CAMPOS ---
-        # Formato: (Nombre Etiqueta, Clave Diccionario, Tipo Input)
+
         self.campos_config = [
             ("Edad", "Edad", "entry"),
             ("País de Origen", "Pais_Origen", "entry"),
@@ -61,9 +57,8 @@ class AplicacionPrediccion:
             ("País Destino Interés", "Pais_Destino", "entry")
         ]
 
-        self.entradas = {} # Aquí guardaremos los widgets para leerlos después
-
-        # Generar formulario dinámicamente
+        self.entradas = {} 
+ 
         row = 0
         for etiqueta, clave, tipo in self.campos_config:
             lbl = tk.Label(self.frame_campos, text=etiqueta, font=("Arial", 10))
@@ -82,27 +77,23 @@ class AplicacionPrediccion:
             widget.grid(row=row, column=1, padx=20, pady=5, sticky="w")
             self.entradas[clave] = widget
             row += 1
-
-        # Botón Predecir
+ 
         btn_predecir = tk.Button(self.root, text="CALCULAR NIVEL", bg="green", fg="white", 
                                  font=("Arial", 12, "bold"), command=self.ejecutar_prediccion)
         btn_predecir.pack(pady=20, fill=tk.X, padx=50)
 
     def ejecutar_prediccion(self):
-        # 1. Recolectar datos del formulario
-        datos_alumno = {}
+        datos_alumno = {} 
         try:
             for etiqueta, clave, tipo in self.campos_config:
-                valor = self.entradas[clave].get()
-                # Pequeña validación para evitar vacíos críticos
+                valor = self.entradas[clave].get() 
                 if not valor and tipo == "entry":
                     valor = "0" if clave in ["Monto_Pagado", "Edad", "Semestre"] else "ninguno"
                 datos_alumno[clave] = valor
-            
-            # 2. Llamar a tu script predict.py
+             
             resultado = predecir_nuevo_alumno(datos_alumno)
 
-            # 3. Mostrar Resultado
+            
             if "Error" in resultado:
                 messagebox.showerror("Error", resultado)
             else:
